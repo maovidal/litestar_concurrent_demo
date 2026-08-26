@@ -1,9 +1,16 @@
+""" ----------------------------------------------------------------------------
+Copyright (c) 2023-2024, VIDAL & ASTUDILLO Ltda and contributors.
+Author: Mauricio Vidal
+Date updated: 2024-03-08
+www.vidalastudillo.com
+---------------------------------------------------------------------------- """
+
 import asyncio
 
 from repo import Repo
 
 
-class ClientA():
+class ClientA:
     """A process that executes every 2 seconds"""
 
     def __init__(self, repo: Repo):

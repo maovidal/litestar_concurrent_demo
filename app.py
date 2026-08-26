@@ -1,6 +1,10 @@
-"""
+""" ----------------------------------------------------------------------------
+Copyright (c) 2023-2024, VIDAL & ASTUDILLO Ltda and contributors.
+Author: Mauricio Vidal
+Date updated: 2024-03-10
+www.vidalastudillo.com
+--------------------------------------------------------------------------------
 After feedback from @provinzkraut
-24-03-10
 
 Objective: Implement an efficient app with two clients and Litestar running
 concurrently. All of them should be able to retrieve and store information in
