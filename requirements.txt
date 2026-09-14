@@ -1,2 +1,2 @@
 litestar ~= 2.22.0	              	# REST API
-uvicorn ~= 0.52.4                   # ASGI web server
+uvicorn ~= 0.53.0                   # ASGI web server
